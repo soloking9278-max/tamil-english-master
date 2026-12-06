@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "title": "Today's example",
   "example": {
-    "id": "ex09956",
+    "id": "ex09957",
     "topic": "Personal Growth",
     "family": "Conditions",
-    "en": "Whenever I get the chance, I try to make time for a hobby.",
-    "ta": "வாய்ப்பு கிடைக்கும் போதெல்லாம் நான் பொழுதுபோக்குக்காக நேரம் ஒதுக்க முயற்சி செய்கிறேன்.",
+    "en": "If it doesn't work the first time, I'll try to make time for a hobby again.",
+    "ta": "முதல் முறை சரியாகவில்லை என்றால், மீண்டும் பொழுதுபோக்குக்காக நேரம் ஒதுக்க முயற்சி செய்வேன்.",
     "action_en": "make time for a hobby",
     "action_ta": "பொழுதுபோக்குக்காக நேரம் ஒதுக்க",
-    "pattern_id": "p056"
+    "pattern_id": "p057"
   },
   "challenge": "Say this sentence aloud three times, then change one detail to make it true for you."
 }
