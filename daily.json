@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "title": "Today's example",
   "example": {
-    "id": "ex09962",
+    "id": "ex09963",
     "topic": "Personal Growth",
     "family": "Reasons",
-    "en": "It helps me to make time for a hobby before I get distracted.",
-    "ta": "கவனம் சிதறுவதற்கு முன் பொழுதுபோக்குக்காக நேரம் ஒதுக்க எனக்கு உதவுகிறது.",
+    "en": "One reason I want to make time for a hobby is to save time.",
+    "ta": "நேரத்தைச் சேமிப்பதற்காகவே நான் பொழுதுபோக்குக்காக நேரம் ஒதுக்க விரும்பும் ஒரு காரணம்.",
     "action_en": "make time for a hobby",
     "action_ta": "பொழுதுபோக்குக்காக நேரம் ஒதுக்க",
-    "pattern_id": "p062"
+    "pattern_id": "p063"
   },
   "challenge": "Say this sentence aloud three times, then change one detail to make it true for you."
 }
