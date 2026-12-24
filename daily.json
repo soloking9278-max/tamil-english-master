@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "title": "Today's example",
   "example": {
-    "id": "ex09974",
+    "id": "ex09975",
     "topic": "Personal Growth",
     "family": "Habits",
-    "en": "I don't do it every day, but I try to make time for a hobby often.",
-    "ta": "நான் இதை தினமும் செய்வதில்லை; ஆனால் அடிக்கடி பொழுதுபோக்குக்காக நேரம் ஒதுக்க முயற்சி செய்கிறேன்.",
+    "en": "I feel proud when I manage to make time for a hobby.",
+    "ta": "என்னால் பொழுதுபோக்குக்காக நேரம் ஒதுக்க முடிந்தால் பெருமையாக உணர்கிறேன்.",
     "action_en": "make time for a hobby",
     "action_ta": "பொழுதுபோக்குக்காக நேரம் ஒதுக்க",
-    "pattern_id": "p074"
+    "pattern_id": "p075"
   },
   "challenge": "Say this sentence aloud three times, then change one detail to make it true for you."
 }
